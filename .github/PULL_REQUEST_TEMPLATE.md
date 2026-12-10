@@ -8,6 +8,6 @@
 
 ## 提交前确认
 
-- [ ] 已阅读 CONTRIBUTING.md 和 DISCLAIMER.md。
+- [ ] 已阅读 CONTRIBUTING.md。
 - [ ] 未包含真实验证链接、个人资料、材料、密码、Cookie 或代理凭据。
 - [ ] 配置或使用方式变化已更新示例和文档。

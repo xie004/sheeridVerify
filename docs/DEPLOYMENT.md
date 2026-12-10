@@ -2,7 +2,7 @@
 
 项目仓库：[JenkinWoo/sheeridVerify](https://github.com/JenkinWoo/sheeridVerify)。
 
-本指南面向获得授权的学校教学、学术研究和流程测试。使用前阅读 [免责声明](../DISCLAIMER.md)；使用真实资料前确认授权和数据处理方式。
+本指南面向获得授权的学校教学、学术研究和流程测试。使用真实资料前确认授权和数据处理方式。
 
 ## 文件与运行要求
 

@@ -1,6 +1,6 @@
 # 参与贡献
 
-欢迎参与 [sheeridVerify](https://github.com/JenkinWoo/sheeridVerify)，改进教学示例、配置校验、错误处理、任务队列、测试及文档。参与前请阅读 [用途说明与免责声明](DISCLAIMER.md)。
+欢迎参与 [sheeridVerify](https://github.com/JenkinWoo/sheeridVerify)，改进教学示例、配置校验、错误处理、任务队列、测试及文档。
 
 ## 开发环境
 
